@@ -2,7 +2,7 @@
   "projectId": "pulseflow-firebase",
   "appId": "1:297592106173:web:9d5f6c7193daf0bcc85bd4",
   "apiKey": "AIzaSyDlUVxcNra1f8Zu9kPGt8P3J4E1MtV22sQ",
-  "authDomain": "pulseflow-serverless.vercel.app",
+  "authDomain": "pulseflow-firebase.firebaseapp.com", // <-- Simply keep this line pointing to Firebase!
   "storageBucket": "pulseflow-firebase.firebasestorage.app",
   "messagingSenderId": "297592106173",
   "measurementId": "G-MBMGY46XMB",
